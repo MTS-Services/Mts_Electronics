@@ -2,8 +2,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && vite build",
+    "dev": "node initiate && vite",
+    "build": "node initiate && vite build",
     "preinstall": "node dist/setup.js"
   },
   "devDependencies": {
